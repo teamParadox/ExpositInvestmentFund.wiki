@@ -35,5 +35,4 @@
   * Профинансировать заявку из общего фонда или фонда для данной области. 
 
 ##  <a name = "Diagram"> </a>  Use case диаграмма  <br>
-  [Ссылка на фото](http://s013.radikal.ru/i322/1508/8a/43c631ae61aa.jpg)
-  ![DiagraM](http://s013.radikal.ru/i322/1508/8a/43c631ae61aa.jpg)
+  ![DiagraM](https://github.com/teamParadox/ExpositInvestmentFund/blob/master/WikiImages/Use%20Case%20Diagram.jpg)
